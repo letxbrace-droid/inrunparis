@@ -1,0 +1,157 @@
+{
+ "maj": "2026-12-05T20:54:18+00:00",
+ "actus": [
+  "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
+  "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
+  "Des frappes russes font au moins huit morts en Ukraine",
+  "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
+  "\"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes",
+  "Auteur d'un attentat mortel contre des soldats américains en 2009, Nidal Hasan a été fusillé au Texas par l'armée américaine",
+  "Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
+  "Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1",
+  "Trois cas de diphtérie diagnostiqués au sein d'une même famille au CHU de Lille",
+  "Les vingt romans français de 2026 à (s')offrir à Noël",
+  "\"Ça empêche parfois de s'endormir\" : qui sont les mystérieux corbeaux qui terrorisent les villages à coups de courriers anonymes ?",
+  "Ce que l'on sait de l'enquête sur les frais de campagne du RN en 2022 et 2024, après la mise en examen de deux ex-proches de Marine Le Pen",
+  "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\"",
+  "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+  "L'équipe de France de handball entre parfaitement dans son Euro en battant la Pologne"
+ ],
+ "foot": {
+  "ligue": "Ligue 1",
+  "journee": 13,
+  "saison": "2026-2027",
+  "prochains": [
+   {
+    "dom": "Troyes",
+    "ext": "Lyon",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/sl5kzg1766617559.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png",
+    "sd": null,
+    "se": null,
+    "quand": "2026-12-06T14:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Rennes",
+    "ext": "Brest",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png",
+    "sd": null,
+    "se": null,
+    "quand": "2026-12-06T16:15:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Marseille",
+    "ext": "Nice",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png",
+    "sd": null,
+    "se": null,
+    "quand": "2026-12-06T19:45:00Z",
+    "statut": "NS"
+   }
+  ],
+  "resultats": [
+   {
+    "dom": "Toulouse",
+    "ext": "Paris Saint-Germain",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png",
+    "sd": "0",
+    "se": "2",
+    "quand": "2026-12-04T19:45:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Lille",
+    "ext": "Auxerre",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png",
+    "sd": "1",
+    "se": "1",
+    "quand": "2026-12-05T16:15:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Monaco",
+    "ext": "Angers",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/ix6q4w1678808069.png",
+    "sd": "1",
+    "se": "1",
+    "quand": "2026-12-05T19:45:00Z",
+    "statut": "2H"
+   },
+   {
+    "dom": "Strasbourg",
+    "ext": "Lorient",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/b8k77w1766625501.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png",
+    "sd": "0",
+    "se": "1",
+    "quand": "2026-12-05T19:45:00Z",
+    "statut": "2H"
+   },
+   {
+    "dom": "Paris FC",
+    "ext": "Le Mans",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/wjhziv1700145026.png",
+    "sd": "0",
+    "se": "0",
+    "quand": "2026-12-05T19:45:00Z",
+    "statut": "2H"
+   },
+   {
+    "dom": "Lens",
+    "ext": "Le Havre",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png",
+    "sd": "0",
+    "se": "1",
+    "quand": "2026-12-05T19:45:00Z",
+    "statut": "2H"
+   }
+  ],
+  "journee_resultats": 13,
+  "classement": [
+   {
+    "rang": "1",
+    "equipe": "Paris Saint-Germain",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png/tiny",
+    "pts": "32",
+    "j": "13"
+   },
+   {
+    "rang": "2",
+    "equipe": "Paris FC",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png/tiny",
+    "pts": "23",
+    "j": "12"
+   },
+   {
+    "rang": "3",
+    "equipe": "Lille",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png/tiny",
+    "pts": "22",
+    "j": "13"
+   },
+   {
+    "rang": "4",
+    "equipe": "Marseille",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png/tiny",
+    "pts": "21",
+    "j": "12"
+   },
+   {
+    "rang": "5",
+    "equipe": "Brest",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png/tiny",
+    "pts": "21",
+    "j": "12"
+   }
+  ]
+ }
+}
