@@ -1,0 +1,247 @@
+{
+ "maj": "2026-12-19T17:51:35+00:00",
+ "actus": [
+  "Mobilisation du 19 décembre : des cortèges non autorisés au cœur de Paris et des tensions dans plusieurs villes, pas d'\"incident notable\" lors de la manifestation autorisée dans la capitale",
+  "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
+  "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+  "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+  "La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France",
+  "\"Ça pique hein\" : des vidéos des caméras piétons des policiers montrent le tir de LBD qui a éborgné un lycéen à Tours",
+  "La nouvelle IA d'OpenAI peut-elle \"deviner\" le code de votre smartphone en analysant les mouvements de vos doigts ?",
+  "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
+  "Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+  "Au Musée postal, à Paris, les bonnes fées se sont penchées sur une exposition qui réveille les contes d'autrefois",
+  "Les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver \"de nouveaux investisseurs\" ou \"un plan de cession\"",
+  "Un homme de 21 ans tué par balles dans une fusillade à Roubaix, un autre grièvement blessé",
+  "La Fondation Brigitte Bardot assignée au tribunal par l'ex-compagnon de la star",
+  "Le musée Guggenheim de New York réduit ses effectifs après l'ouverture de celui d'Abou Dhabi",
+  "Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro"
+ ],
+ "foot": {
+  "ligue": "Ligue 1",
+  "journee": 15,
+  "saison": "2026-2027",
+  "prochains": [
+   {
+    "dom": "Brest",
+    "ext": "Marseille",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-02T16:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Monaco",
+    "ext": "Nice",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-02T20:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Toulouse",
+    "ext": "Angers",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/ix6q4w1678808069.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-02T20:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Lorient",
+    "ext": "Auxerre",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-02T20:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Troyes",
+    "ext": "Rennes",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/sl5kzg1766617559.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-02T20:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Le Mans",
+    "ext": "Lyon",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/wjhziv1700145026.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-03T14:00:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Lille",
+    "ext": "Strasbourg",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/b8k77w1766625501.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-03T16:15:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Paris FC",
+    "ext": "Le Havre",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-03T16:15:00Z",
+    "statut": "NS"
+   },
+   {
+    "dom": "Lens",
+    "ext": "Paris Saint-Germain",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png",
+    "sd": null,
+    "se": null,
+    "quand": "2027-01-03T19:45:00Z",
+    "statut": "NS"
+   }
+  ],
+  "resultats": [
+   {
+    "dom": "Auxerre",
+    "ext": "Toulouse",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png",
+    "sd": "1",
+    "se": "1",
+    "quand": "2026-12-11T19:45:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Angers",
+    "ext": "Strasbourg",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/ix6q4w1678808069.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/b8k77w1766625501.png",
+    "sd": "1",
+    "se": "0",
+    "quand": "2026-12-12T19:45:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Nice",
+    "ext": "Lens",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png",
+    "sd": "1",
+    "se": "2",
+    "quand": "2026-12-12T19:45:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Paris Saint-Germain",
+    "ext": "Paris FC",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png",
+    "sd": "2",
+    "se": "0",
+    "quand": "2026-12-12T16:15:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Brest",
+    "ext": "Troyes",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/sl5kzg1766617559.png",
+    "sd": "0",
+    "se": "1",
+    "quand": "2026-12-12T19:45:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Le Havre",
+    "ext": "Le Mans",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/wjhziv1700145026.png",
+    "sd": "2",
+    "se": "0",
+    "quand": "2026-12-12T19:45:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Rennes",
+    "ext": "Monaco",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png",
+    "sd": "4",
+    "se": "2",
+    "quand": "2026-12-13T16:15:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Lorient",
+    "ext": "Lille",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png",
+    "sd": "2",
+    "se": "0",
+    "quand": "2026-12-13T14:00:00Z",
+    "statut": "FT"
+   },
+   {
+    "dom": "Lyon",
+    "ext": "Marseille",
+    "bdom": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png",
+    "bext": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png",
+    "sd": "1",
+    "se": "2",
+    "quand": "2026-12-13T19:45:00Z",
+    "statut": "FT"
+   }
+  ],
+  "journee_resultats": 14,
+  "classement": [
+   {
+    "rang": "1",
+    "equipe": "Paris Saint-Germain",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png/tiny",
+    "pts": "35",
+    "j": "14"
+   },
+   {
+    "rang": "2",
+    "equipe": "Marseille",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png/tiny",
+    "pts": "27",
+    "j": "14"
+   },
+   {
+    "rang": "3",
+    "equipe": "Paris FC",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/yuvtsy1447594254.png/tiny",
+    "pts": "24",
+    "j": "14"
+   },
+   {
+    "rang": "4",
+    "equipe": "Lyon",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png/tiny",
+    "pts": "23",
+    "j": "14"
+   },
+   {
+    "rang": "5",
+    "equipe": "Monaco",
+    "badge": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png/tiny",
+    "pts": "23",
+    "j": "14"
+   }
+  ]
+ }
+}
